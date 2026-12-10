@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Flask Проект</title>
+    <!-- Подключаем CSS файл -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <!-- Подключаем шрифт (необязательно, но красиво) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Привет! Это мой Flask-проект</h1>
+            <p class="subtitle">Демонстрация работы сервера</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Текущее время сервера:</h2>
+                <p class="time">{{ current_time }}</p>
+            </div>
+            
+            <div class="info-block">
+                <p>Этот проект создан для студентов, чтобы показать, как Flask может выглядеть стильно.</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>© 2026 Lok Project. Все права защищены.</p>
+        </footer>
+    </div>
+</body>
+</html>
